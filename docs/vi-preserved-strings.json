@@ -1,0 +1,154 @@
+[
+  {
+    "path": "lib/controllers/packing_session_barcode_coordinator.dart",
+    "value": "摄像头已经关闭"
+  },
+  {
+    "path": "lib/controllers/packing_session_barcode_coordinator.dart",
+    "value": "摄像头尚未准备完成"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "未准备"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "摄像头初始化"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "摄像头打开"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "麦克风被占用"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "权限"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "没有检测到"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "断开"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "声音"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "麦克风"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "分段"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "文件创建"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "保存"
+  },
+  {
+    "path": "lib/controllers/packing_session_controller.dart",
+    "value": "视频编码器"
+  },
+  {
+    "path": "lib/models/recording_operation_mode.dart",
+    "value": "退货"
+  },
+  {
+    "path": "lib/models/recording_session.dart",
+    "value": "未识别面单"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "清除"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "发货"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "退货"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "开始工作"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "开始录制"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "停止工作"
+  },
+  {
+    "path": "lib/services/barcode_candidate_policy.dart",
+    "value": "停止录制"
+  },
+  {
+    "path": "lib/services/microphone_busy_policy.dart",
+    "value": "麦克风"
+  },
+  {
+    "path": "lib/services/recording_database.dart",
+    "value": "${stem}_独立_$suffix$number$extension"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "手动删除"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "异常恢复"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "未识别面单_${_timestamp(startedAt)}_异常恢复_$sourceStem.mp4"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "未识别面单_${_timestamp(startedAt)}_异常恢复_"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "损坏录像"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "未识别面单_${_timestamp(startedAt)}_异常退出_损坏_$sourceStem.mp4"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "未识别面单_${_timestamp(startedAt)}_异常退出_损坏_"
+  },
+  {
+    "path": "lib/services/session_repository.dart",
+    "value": "未识别面单"
+  },
+  {
+    "path": "lib/services/share_file_naming.dart",
+    "value": "^(?:MAN_)?\\d{8}_\\d{6}_(Ship|Return|发货|退货)(_.+)?$"
+  },
+  {
+    "path": "lib/services/share_file_naming.dart",
+    "value": "^.+_\\d{8}_\\d{6}_(Ship|Return|发货|退货)(_.+)?$"
+  },
+  {
+    "path": "lib/services/video_share_service.dart",
+    "value": "${stem}_分享_$key$extension"
+  },
+  {
+    "path": "lib/services/video_share_service.dart",
+    "value": "未识别面单_录像.mp4"
+  }
+]

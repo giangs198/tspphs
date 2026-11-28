@@ -1,0 +1,207 @@
+{
+  "version": 4,
+  "format": "audio-24khz-48kbitrate-mono-mp3",
+  "prompts": [
+    {
+      "id": "shippingMode",
+      "text": "Chế độ gửi hàng",
+      "priority": "normal",
+      "voice": "vi+f2",
+      "file": "shipping_mode.mp3",
+      "bytes": 8300,
+      "sha256": "807e8ac461a42eb5b694d57cbbf5f1c96a909045e3d6fa6ff618d0e884c13028",
+      "cacheKey": "45dba59d277a3910bb3e4296754a19ae2ab95eec250466f1a82fc0c92f3c154a"
+    },
+    {
+      "id": "returnMode",
+      "text": "Chế độ trả hàng",
+      "priority": "normal",
+      "voice": "vi+f2",
+      "file": "return_mode.mp3",
+      "bytes": 8300,
+      "sha256": "48ad741fc121c3496fd59afc0b1d5861812f1562fbcd228f44178ce73da61d29",
+      "cacheKey": "feb89767f687b71133625d56db53e4ba29166d01131b655fa684ff2b67e93f47"
+    },
+    {
+      "id": "recordingStarted",
+      "text": "Bắt đầu quay",
+      "priority": "normal",
+      "voice": "vi+f2",
+      "file": "recording_started.mp3",
+      "bytes": 6572,
+      "sha256": "33538a9285191b251beb1a74d23c0640fe0059a85f3f0f5bd171f3895754fd8c",
+      "cacheKey": "09a13414c14ec356ed3d4dd3a7193ec52e78ec8fdeb263c28d59cc05e2841de9"
+    },
+    {
+      "id": "recordingStopped",
+      "text": "Dừng quay",
+      "priority": "normal",
+      "voice": "vi+f2",
+      "file": "recording_stopped.mp3",
+      "bytes": 5996,
+      "sha256": "ee2e28a92cd96e3e054d92e987387b373f989ed88a3f8495c44616e34ada9d72",
+      "cacheKey": "c581f8c0c28868c4934233749091c58023f53e627b72f1a7539f80ce670aabcc"
+    },
+    {
+      "id": "previewEnabled",
+      "text": "Đã bật thông báo giọng nói",
+      "priority": "normal",
+      "voice": "vi+f2",
+      "file": "preview_enabled.mp3",
+      "bytes": 9740,
+      "sha256": "12a124b4f92e7f112ae13dd78c1777dab377ef095a987910d92ba37a8de1ec1e",
+      "cacheKey": "156e507d7d9531cbcf201a016dd54bf659e21c2ce46a167a2ac2c90b41e3da98"
+    },
+    {
+      "id": "testOrderReceived",
+      "text": "Đã nhận đơn hàng thử nghiệm",
+      "priority": "normal",
+      "voice": "vi+f2",
+      "file": "test_order_received.mp3",
+      "bytes": 10892,
+      "sha256": "9537c8b6b21129ceb50878b954f461f30c03967e7ab13b9264e0454369d04e3a",
+      "cacheKey": "128c6395612cdc407a9ca21a231f2f031bd192528fb9b68a65d586f14ac3750f"
+    },
+    {
+      "id": "duplicateOrderWarning",
+      "text": "Cảnh báo, trùng mã vận đơn, vui lòng xác nhận",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "duplicate_order_warning.mp3",
+      "bytes": 18380,
+      "sha256": "26c32309aada4c2aaa52cd7f738335111494e555de1ee4303d34b9049f95e778",
+      "cacheKey": "6b699d1f096dca98e0914b9d5c1e1ae04842a582460a988eb8259bbed0f11bd1"
+    },
+    {
+      "id": "invalidTrackingNumber",
+      "text": "Mã vận đơn không hợp lệ, đã chặn",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "invalid_tracking_number.mp3",
+      "bytes": 14204,
+      "sha256": "66b6894c99f70a98af2b3658d96a9fb54bb5d677b58256456d9caf6f70693079",
+      "cacheKey": "fc342cab3503910b39ebe5b7364bef7381b8ba2af59e42ed7fc9aabc1271b7f9"
+    },
+    {
+      "id": "trackingNumberMismatch",
+      "text": "Mã vận đơn không khớp, tiếp tục quay",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "tracking_number_mismatch.mp3",
+      "bytes": 14204,
+      "sha256": "0cd81fbdd6c2fe01e27b82b5a45e9ffe26295cceda0d094fd0c1c14332dd3d31",
+      "cacheKey": "e43a9ca9fa03e880c9ec0a8538781a40e5ca0bd1534a96ff3ab0d5562587dfc7"
+    },
+    {
+      "id": "cameraNotReady",
+      "text": "Camera chưa sẵn sàng",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "camera_not_ready.mp3",
+      "bytes": 10172,
+      "sha256": "56391a7c1662945ce68598f3fe95705253e1c1f075776f76a5db547273af8420",
+      "cacheKey": "c1daaa3173095dfc438156fcf5bef782ff38bf3dc1e7a362dfcc9fc6468db1eb"
+    },
+    {
+      "id": "cameraNotFound",
+      "text": "Không tìm thấy camera",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "camera_not_found.mp3",
+      "bytes": 9308,
+      "sha256": "05483109a95b08d48dd8b05bb2ad8c2499c15424e004e0ef6d1dd94c9d2f799c",
+      "cacheKey": "57be32b967b0c77f3236461944cdcf97d1a6022ec43c38193c1bedc485b74552"
+    },
+    {
+      "id": "permissionRequired",
+      "text": "Cần quyền camera và micrô",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "permission_required.mp3",
+      "bytes": 11612,
+      "sha256": "6ceca9aa691b32a8584d51aa04d3cce5bdd9ef8237044ee0466af5154b4eb0c4",
+      "cacheKey": "d356e06e1a1458a9e41b687c7d8fa8695c2ffb908f8c91eefd01f06ea5c58123"
+    },
+    {
+      "id": "recordingFailed",
+      "text": "Không thể bắt đầu quay, hãy hướng lại vào mã vận đơn",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "recording_failed.mp3",
+      "bytes": 18236,
+      "sha256": "952fbee85c661c24ade40adee68a439c6e22acc25b254fcf084b4efeb47efd89",
+      "cacheKey": "0bd0c87c9a0af48d7141b08e6d549ed8d73e706a28b83f7de3b36b9371846023"
+    },
+    {
+      "id": "audioRecordingFailed",
+      "text": "Ghi âm bất thường",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "audio_recording_failed.mp3",
+      "bytes": 8300,
+      "sha256": "5689643c9a045ad05ae63903eaa714b3eff1c2078fc970158a4ea89449090ab3",
+      "cacheKey": "82d7f90de0d96df491640195c50ce46776c466e74fd29b4181b847879acc8260"
+    },
+    {
+      "id": "microphoneBusy",
+      "text": "Micrô đang bận. Hãy đóng ứng dụng đang dùng micrô rồi thử lại.",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "microphone_busy.mp3",
+      "bytes": 24428,
+      "sha256": "31b0aff7c76a26ab246910e4218d5c83e31d49f8d05b2ab172a297911f83bd45",
+      "cacheKey": "6bf5e7aa7579e2d1bd1df0ec0efb2bff72174e7a9d676895a44f792fdc636c34"
+    },
+    {
+      "id": "videoFileCreateFailed",
+      "text": "Tạo tệp video thất bại",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "video_file_create_failed.mp3",
+      "bytes": 10892,
+      "sha256": "23dc3237bfaa373249aa731eca47c57c7203327874eca95273f9c343a7a8c225",
+      "cacheKey": "0fbd1d602d42f155db5b167b866aac86c4617ed6b73d522e9c89e1fbc55c5d5a"
+    },
+    {
+      "id": "segmentSaveFailed",
+      "text": "Lưu đoạn video thất bại",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "segment_save_failed.mp3",
+      "bytes": 11036,
+      "sha256": "a5ef4ab9c2725cfc15dfba68b7bf96a14d6909f0f2a44f45759e832511aedf77",
+      "cacheKey": "87c5b12521f560cad9df11e3cca80e0810e02f652861cefb6c4f6850a262972c"
+    },
+    {
+      "id": "recordingSaveFailed",
+      "text": "Lưu video thất bại, không chuyển ứng dụng hoặc khóa màn hình rồi thử lại",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "recording_save_failed.mp3",
+      "bytes": 26012,
+      "sha256": "b3814b30c47e312b2e0346cb0a0f75c35ce3ccdc9886762c7569273a58952340",
+      "cacheKey": "b51a57ec1c6505639c6609a1099b2c08155efc9102a535f21562f4aad0ac006f"
+    },
+    {
+      "id": "storageInsufficient",
+      "text": "Không đủ dung lượng dự trữ, hãy dọn bộ nhớ hoặc kết nối PC để sao lưu",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "storage_insufficient.mp3",
+      "bytes": 26012,
+      "sha256": "bc317046a77befae527bdea97651024459f1c02076e07429bb647f61c9950260",
+      "cacheKey": "682131507edc362cda9d702c7fabc6862deb0bd98c5207d0731a9350a82f9fe4"
+    },
+    {
+      "id": "cameraDisconnected",
+      "text": "Camera đã mất kết nối",
+      "priority": "warning",
+      "voice": "vi",
+      "file": "camera_disconnected.mp3",
+      "bytes": 10172,
+      "sha256": "e09a94ea3783906eac60be433fb451c4ccc6a568d5b42c9184518c85223b6631",
+      "cacheKey": "bb21376393aceb2b53833221f9cc46cb6e22df90095dce4a43ba87a9bbb627c5"
+    }
+  ],
+  "generator": "eSpeak (offline) + FFmpeg"
+}
